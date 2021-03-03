@@ -2,6 +2,10 @@
 
 Some sunpaper users have passed along tips/tricks that they've used in their setups that I'm happy to share here. Maybe something will inspire you or be useful along the way.
 
+## External config file
+
+- See [jso8910 - Suggestion: Add a configuration file](https://github.com/hexive/sunpaper/issues/3)
+
 ## Symbolic link to the current theme
 
 Change the wallpaper theme with symbolic link instead of editing the configuration file directly. 
