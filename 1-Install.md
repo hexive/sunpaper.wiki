@@ -1,6 +1,6 @@
 ## Dependencies
 
-Make sure these utilities are already installed. Depending on your distro they may be available within community repositories. If not, these are both pretty easy to build from github source.
+Make sure these utilities are already installed. Depending on your distro they may be available within community repositories. If not, these are [both pretty easy to build](https://github.com/hexive/sunpaper/wiki/Creative-Uses#building-sunwait-dependency) from github source.
 
 1. [sunwait](https://github.com/risacher/sunwait)
 2. [wallutils](https://github.com/xyproto/wallutils) (for `setwallpaper`)
