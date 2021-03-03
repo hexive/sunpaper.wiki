@@ -30,8 +30,15 @@ Sunpaper can call pywal to set a new color scheme based on the wallpaper for eac
 If you like to use pywal with specific options you may set them here:  
 `pywal_options=""`
 
-for example:  
-`pywal_options="-l -e --backend [colorthief]"`
+for example to prevent reload and use a custom color backend:  
+`pywal_options="-e --backend [colorthief]"`
+
+Set pywal options that will be used only during the DAY or NIGHT:  
+pywal_options_day=""  
+pywal_options_night=""  
+
+For example to use pywal light themes during the day:  
+`pywal_options_day="-l"` 
 
 
 **Darkmode**
@@ -44,8 +51,8 @@ If darkmode is enabled, use these two lines to set the the external command to r
 `darkmode_run_night=""`  
 
 For example:  
-`darkmode_run_day="bash /path/to/switch.sh light"`  
-`darkmode_run_night="bash /path/to/switch.sh dark"` 
+`darkmode_run_day="/path/to/switch.sh light"`  
+`darkmode_run_night="/path/to/switch.sh dark"` 
 
 
 **Waybar Mode**
