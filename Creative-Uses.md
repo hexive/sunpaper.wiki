@@ -12,7 +12,7 @@ It can be difficult to keep sunpaper updated with the configuration settings in 
 
 ## Building sunwait dependency
 
-If you need to build the sunwait dependency from the github source 
+If you need to build the sunwait dependency from the [github source](https://github.com/risacher/sunwait) 
 
 - See [testuser73847  - Sunwait build process](https://www.reddit.com/r/unixporn/comments/lt7dtq/oc_sunpaper_dynamic_wallpaper_timing_based_on/gp6etrc/)
 
