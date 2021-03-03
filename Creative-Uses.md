@@ -4,6 +4,8 @@ Some sunpaper users have passed along tips/tricks that they've used in their set
 
 ## External config file
 
+It can be difficult to keep sunpaper updated with the configuration settings in the same file as the script. You can now, optionally, keep your configuration settings at ~/.config/sunpaper/config 
+
 - See [jso8910 - Suggestion: Add a configuration file](https://github.com/hexive/sunpaper/issues/3)
 
 ## Symbolic link to the current theme
