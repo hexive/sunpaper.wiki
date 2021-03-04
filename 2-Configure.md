@@ -22,25 +22,6 @@ Options include: stretch | center | tile | scale | zoom | fill
 Sunpaper writes some cache files to keep track of persistent variables. Set a different location for these or just leave it as the default.
 `cachePath="$HOME/.cache"`
 
-**Pywal Mode**
-
-Sunpaper can call pywal to set a new color scheme based on the wallpaper for each image change. Enable this mode with:   
-`pywalmode_enable="true"`
-
-If you like to use pywal with specific options you may set them here:  
-`pywal_options=""`
-
-for example to prevent reload and use a custom color backend:  
-`pywal_options="-e --backend [colorthief]"`
-
-Set pywal options that will be used only during the DAY or NIGHT:  
-pywal_options_day=""  
-pywal_options_night=""  
-
-For example to use pywal light themes during the day:  
-`pywal_options_day="-l"` 
-
-
 **Darkmode**
 
 You may use the script to trigger a darkmode on your desktop or any other actions you want to preform on day / night. This feature is disabled by default but you can enable it like:  
@@ -59,6 +40,29 @@ For example:
 
 And finally, if you are using --waybar mode you may set the icon display for that here.  
 `status_icon=""`
+
+**Pywal Mode**
+
+Sunpaper can call pywal to set a new color scheme based on the wallpaper for each image change. Enable this mode with:   
+`pywalmode_enable="true"`
+
+If you like to use pywal with specific options you may set them here:  
+`pywal_options=""`
+
+for example to prevent reload and use a custom color backend:  
+`pywal_options="-e --backend [colorthief]"`
+
+Set pywal options that will be used only during the DAY or NIGHT:  
+pywal_options_day=""  
+pywal_options_night=""  
+
+For example to use pywal light themes during the day:  
+`pywal_options_day="-l"` 
+
+Some pywal options like themes would be in conflict with setting colors by image. If you wish to use pywal themes, set these to false to disable setting colors by image.  
+`pywal_image_day="true"`  
+`pywal_image_night="true"`  
+
 
 
 **Manual Offsets**
