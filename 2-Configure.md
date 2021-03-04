@@ -2,7 +2,8 @@
 
 Sunpaper takes a few configuration options available by editing the sunpaper.sh file directly:
 
-**Basic Configuration**
+
+## Basic Configuration
 
 Set your latitude and longitude for your current location. If you aren't sure you can get these numbers from places like [latlong.net](https://www.latlong.net/) or even google maps.
 
@@ -22,7 +23,8 @@ Options include: stretch | center | tile | scale | zoom | fill
 Sunpaper writes some cache files to keep track of persistent variables. Set a different location for these or just leave it as the default.
 `cachePath="$HOME/.cache"`
 
-**Darkmode**
+
+## Darkmode
 
 You may use the script to trigger a darkmode on your desktop or any other actions you want to preform on day / night. This feature is disabled by default but you can enable it like:  
 `darkmode_enable="true"`
@@ -36,12 +38,13 @@ For example:
 `darkmode_run_night="/path/to/switch.sh dark"` 
 
 
-**Waybar Mode**
+## Waybar Mode
 
-And finally, if you are using --waybar mode you may set the icon display for that here.  
+If you are using --waybar mode you may set the icon display for that here.  
 `status_icon=""`
 
-**Pywal Mode**
+
+## Pywal Mode
 
 Sunpaper can call pywal to set a new color scheme based on the wallpaper for each image change. Enable this mode with:   
 `pywalmode_enable="true"`
@@ -64,8 +67,7 @@ Some pywal options like themes would be in conflict with setting colors by image
 `pywal_image_night="true"`  
 
 
-
-**Manual Offsets**
+## Manual Offsets
 
 The timing of wallpaper changes is also configurable with human-readable relative time statements, if you can make sense of the bash--take a look at the `get_suntimes()` function. By default, most of the day/night is represented with a single wallpaper image, but then there is a flurry of activity within 1.5 hours of both sunrise/sunset.
 
