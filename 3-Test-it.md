@@ -1,5 +1,3 @@
-## Test it
-
 You can test the configuration by just calling the script directly:  
 `./sunpaper.sh`
 
