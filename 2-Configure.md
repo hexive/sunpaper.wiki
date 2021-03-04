@@ -1,5 +1,3 @@
-## Configure
-
 Sunpaper takes a few configuration options available by editing the sunpaper.sh file directly:
 
 
@@ -23,6 +21,9 @@ Options include: stretch | center | tile | scale | zoom | fill
 Sunpaper writes some cache files to keep track of persistent variables. Set a different location for these or just leave it as the default.
 `cachePath="$HOME/.cache"`
 
+
+***
+The rest of these are for optional display modes.
 
 ## Darkmode
 
