@@ -4,9 +4,6 @@ Make sure these utilities are already installed. Depending on your distro they m
 
 1. [sunwait](https://github.com/risacher/sunwait)
 2. [wallutils](https://github.com/xyproto/wallutils) (for `setwallpaper`)
-
-**(Optionally)**
-
 3. [pywal](https://github.com/dylanaraps/pywal) (optionally, for pywal color scheme changes)
 4. [font awesome](https://fontawesome.com) (optionally, for waybar status icon)
 
