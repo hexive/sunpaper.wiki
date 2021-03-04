@@ -1,5 +1,3 @@
-## Set it to run automatically
-
 Ideally, the script is called from something with an interval of 60 seconds. That's why statusbars are easy choices, but there are many other options.
 
 ![Waybar Tooltip](https://raw.githubusercontent.com/hexive/sunpaper/main/screenshots/waybar.jpg)
