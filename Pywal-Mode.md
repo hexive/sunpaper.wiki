@@ -1,3 +1,5 @@
+> **Pywal Mode depends on [pywal](https://github.com/dylanaraps/pywal) so make sure it's installed and working properly before activating this mode**
+
 Sunpaper can call pywal to set a new color scheme based on the wallpaper for each image change. Enable this mode with:   
 `pywalmode_enable="true"`
 
@@ -5,7 +7,7 @@ If you like to use pywal with specific options you may set them here:
 `pywal_options=""`
 
 for example to prevent reload and use a custom color backend:  
-`pywal_options="-e --backend [colorthief]"`
+`pywal_options="-e --backend colorthief"`
 
 Set pywal options that will be used only during the DAY or NIGHT:  
 pywal_options_day=""  
