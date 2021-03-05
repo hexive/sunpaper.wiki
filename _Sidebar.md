@@ -1,8 +1,10 @@
 
 * [Install](https://github.com/hexive/sunpaper/wiki/1-Install)  
 * [Configure](https://github.com/hexive/sunpaper/wiki/2-Configure)
-  * Nest
-  * Nest
+  * Darkmode
+  * Pywal mode
+  * Waybar mode
+  * Oguri mode
 * [Test it](https://github.com/hexive/sunpaper/wiki/3-Test-it)  
 * [Set it to run automatically](https://github.com/hexive/sunpaper/wiki/4-Set-it-to-run-automatically)
 
