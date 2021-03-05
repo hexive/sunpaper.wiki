@@ -8,16 +8,16 @@ Enable this mode with:
 If you like to use pywal with specific options you may set them here:  
 `pywal_options=""`
 
-for example to prevent reload and use a custom color backend:  
+For example, to skip wal's reloading gtk/i3/sway/etc and use a custom color backend:  
 `pywal_options="-e --backend colorthief"`
 
 Set pywal options that will be used only during the DAY or NIGHT:  
 pywal_options_day=""  
 pywal_options_night=""  
 
-For example to use pywal light themes during the day:  
+For example, to use pywal light themes during the day:  
 `pywal_options_day="-l"` 
 
-Some pywal options like themes would be in conflict with setting colors by image. If you wish to use pywal themes, set these to false to disable setting colors by image.  
+Some pywal options like themes would be in conflict with setting colors by image. If you wish to use pywal themes, set these to false to disable setting colors by image during this timeframe. 
 `pywal_image_day="true"`  
 `pywal_image_night="true"`  
