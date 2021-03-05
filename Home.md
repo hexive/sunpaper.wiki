@@ -7,4 +7,3 @@ Welcome to the `sunpaper` wiki!
 1. [Set it to run automatically](https://github.com/hexive/sunpaper/wiki/Set-it-to-run-automatically)
 
 [Creative Uses or Tips & Tricks](https://github.com/hexive/sunpaper/wiki/Creative-Uses)  
-[Known Issues](https://github.com/hexive/sunpaper/wiki/Known-Issues)  
