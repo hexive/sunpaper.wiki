@@ -1,1 +1,1 @@
-https://github.com/vilhalmer/oguri
+> **Sway/Oguri Mode depends on [oguri](https://github.com/vilhalmer/oguri) so make sure it's installed and working properly before activating this mode** 
