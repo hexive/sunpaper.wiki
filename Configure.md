@@ -29,8 +29,8 @@ The timing of wallpaper changes is also configurable with human-readable relativ
 ***
 The rest of the configuration settings are for optional display modes.
 
-* Darkmode
-* Pywal mode
-* Waybar mode
-* Oguri mode
+* [Darkmode](https://github.com/hexive/sunpaper/wiki/Darkmode)
+* [Pywal mode](https://github.com/hexive/sunpaper/wiki/Pywal-Mode)
+* [Waybar mode](https://github.com/hexive/sunpaper/wiki/Waybar-Mode)
+* [Sway/Oguri mode](https://github.com/hexive/sunpaper/wiki/Oguri-Mode)
 
