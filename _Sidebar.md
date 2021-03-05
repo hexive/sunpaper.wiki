@@ -1,10 +1,10 @@
 
 * [Install](https://github.com/hexive/sunpaper/wiki/Install)  
 * [Configure](https://github.com/hexive/sunpaper/wiki/Configure)
-  * Darkmode
-  * Pywal mode
-  * Waybar mode
-  * Oguri mode
+  * [Darkmode](https://github.com/hexive/sunpaper/wiki/Darkmode)
+  * [Pywal mode](https://github.com/hexive/sunpaper/wiki/Pywal-Mode)
+  * [Waybar mode](https://github.com/hexive/sunpaper/wiki/Waybar-Mode)
+  * [Sway/Oguri mode](https://github.com/hexive/sunpaper/wiki/Oguri-Mode)
 * [Test it](https://github.com/hexive/sunpaper/wiki/Test-it)  
 * [Set it to run automatically](https://github.com/hexive/sunpaper/wiki/Set-it-to-run-automatically)
 
