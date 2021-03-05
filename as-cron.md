@@ -1,0 +1,1 @@
+[Crontab setup to call a script every minute](https://linuxhint.com/run_cron_job_every_minute/)
