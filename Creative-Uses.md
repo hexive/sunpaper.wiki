@@ -17,7 +17,7 @@ If you need to build the sunwait dependency from the [github source](https://git
 
 ## Building wallutil dependency
 
-[Wallutil has good documentation](https://github.com/xyproto/wallutils) for installing or building the program.
+Wallutil has good documentation for installing or building the program from [github source](https://github.com/xyproto/wallutils).
 
 Sunpaper only uses one of the wallutil utilities `setwallpaper` so, if you prefer, instead of building the whole package you can just get that one utility with Go 1.11 or later:
 ```
