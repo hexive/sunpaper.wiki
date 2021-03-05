@@ -5,7 +5,7 @@ Sunpaper can call pywal to set a new color scheme with each dynamic wallpaper ch
 Enable this mode with:   
 `pywalmode_enable="true"`
 
-If you like to use pywal with specific options you may set them here:  
+If you like to use pywal with specific options you may set them here (see all at wal -h):  
 `pywal_options=""`
 
 For example, to skip wal's reloading gtk/i3/sway/etc and use a custom color backend:  
