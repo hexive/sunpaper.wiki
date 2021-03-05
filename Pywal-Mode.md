@@ -1,6 +1,8 @@
 > **Pywal Mode depends on [pywal](https://github.com/dylanaraps/pywal) so make sure it's installed and working properly before activating this mode**
 
-Sunpaper can call pywal to set a new color scheme based on the wallpaper for each image change. Enable this mode with:   
+Sunpaper can call pywal to set a new color scheme with each dynamic wallpaper change. This is pretty awesome. 
+
+Enable this mode with:   
 `pywalmode_enable="true"`
 
 If you like to use pywal with specific options you may set them here:  
