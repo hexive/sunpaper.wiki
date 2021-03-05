@@ -1,6 +1,6 @@
 Add to waybar/config:
 
-with a status bar icon and sun time report on tooltip as shown above:
+with a status bar icon and sun time report on tooltip with [waybar mode](https://github.com/hexive/sunpaper/wiki/Waybar-Mode):
 ```
 "custom/sunpaper": {
   "exec": "/path/to/sunpaper.sh --waybar",
