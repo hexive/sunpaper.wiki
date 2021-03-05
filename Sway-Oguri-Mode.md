@@ -29,7 +29,7 @@ This second change is optional, but I like it. When the Oguri socket is first in
 
 `image=/path/to/sunpaper/screenshots/sway-gray.png`
 
-you can find this `.png` in the /sunpaper/screenshots/sway-gray.png directory.
+you can find this `.png` in the [/sunpaper/screenshots/sway-gray.png](https://github.com/hexive/sunpaper/blob/main/screenshots/sway-gray.png) directory.
 
 ***
 Within the sunpaper.sh configuration file (in the sunpaper.sh script itself)
