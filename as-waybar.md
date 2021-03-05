@@ -1,7 +1,7 @@
 Add this line to your startup applications in your main sway config file.    
 `exec /path/to/sunpaper.sh -c && /path/to/sunpaper.sh`
 
-## as a waybar module
+### as a waybar module
 
 Add to waybar/config:
 
