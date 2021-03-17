@@ -29,6 +29,8 @@ The timing of wallpaper changes is also configurable with human-readable relativ
 ***
 The rest of the configuration settings are for optional display modes.
 
+* [Moonphase Mode](https://github.com/hexive/sunpaper/wiki/Moonphase-Mode)
+* [Live Weather Mode](https://github.com/hexive/sunpaper/wiki/Live-Weather-Mode)
 * [Darkmode](https://github.com/hexive/sunpaper/wiki/Darkmode) - run external scripts on a day/night trigger
 * [Pywal mode](https://github.com/hexive/sunpaper/wiki/Pywal-Mode) - get on-the-fly color scheme changes for each wallpaper change.
 * [Waybar mode](https://github.com/hexive/sunpaper/wiki/Waybar-Mode) - display icon and transition report as tooltip
