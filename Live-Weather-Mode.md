@@ -1,9 +1,9 @@
 Show a wallpaper that reflects the current weather conditions outside.
 
-> Additional Dependencies
+> **Additional Dependencies**
 >
-> * an openweather free api key (details below)
-> * wget
+> * **an openweather free api key (details below)**
+> * **wget**
 
 This only works with Corporate-Synergy theme so make sure it's already set as your theme choice.  
 `wallpaperPath="$HOME/sunpaper/images/Corporate-Synergy"`
