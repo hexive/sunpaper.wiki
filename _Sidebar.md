@@ -1,6 +1,8 @@
 
 * [Install](https://github.com/hexive/sunpaper/wiki/Install)  
 * [Configure](https://github.com/hexive/sunpaper/wiki/Configure)
+  * [Moonphase Mode](https://github.com/hexive/sunpaper/wiki/Moonphase-Mode)
+  * [Live Weather Mode](https://github.com/hexive/sunpaper/wiki/Live-Weather-Mode)
   * [Darkmode](https://github.com/hexive/sunpaper/wiki/Darkmode)
   * [Pywal mode](https://github.com/hexive/sunpaper/wiki/Pywal-Mode)
   * [Waybar mode](https://github.com/hexive/sunpaper/wiki/Waybar-Mode)
