@@ -11,7 +11,8 @@ This only works with Corporate-Synergy theme so make sure it's already set as yo
 Enable the live weather mode with:  
 `weather_enable="true"`
 
-We're using an API from openweathermap.org to get your local weather conditions. You'll need to sign up for a free API Key.  [https://openweathermap.org/price](https://openweathermap.org/price)
+We're using an API from openweathermap.org to get your local weather conditions. You'll need to sign up for a free API Key:  
+[https://openweathermap.org/price](https://openweathermap.org/price)
 
 Set you API key in the sunpaper.sh config here:  
 `weather_api_key=""`
