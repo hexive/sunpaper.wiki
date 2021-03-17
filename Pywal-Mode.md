@@ -1,6 +1,8 @@
-> **Pywal Mode depends on [pywal](https://github.com/dylanaraps/pywal) so make sure it's installed and working properly before activating this mode**
-
 Sunpaper can call pywal to set a new color scheme with each dynamic wallpaper change. This is pretty awesome. 
+
+![Pywal Integration](https://raw.githubusercontent.com/hexive/sunpaper/main/screenshots/sunpaper-compressed.gif)
+
+> **Pywal Mode depends on [pywal](https://github.com/dylanaraps/pywal) so make sure it's installed and working properly before activating this mode**
 
 Enable this mode with:   
 `pywalmode_enable="true"`
