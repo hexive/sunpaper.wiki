@@ -1,3 +1,6 @@
+![Waybar Tooltip](https://raw.githubusercontent.com/hexive/sunpaper/main/screenshots/corporate-rain-560.jpg)
+
+
 Show a wallpaper that reflects the current weather conditions outside.
 
 > **Additional Dependencies**
