@@ -9,7 +9,7 @@ Make sure these utilities are already installed. Depending on your distro they m
 
 `git clone https://github.com/hexive/sunpaper`  
 
-> NOTE: The Wallpaper image files in sunpaper/images are quite large (165MB+ total), so if bandwitdh is a concern you could also just grab the sunpaper.sh script and an individual folder for the theme you want.
+> NOTE: The Wallpaper image files in sunpaper/images are quite large (450MB+ total), so if bandwitdh is a concern you could also just grab the sunpaper.sh script and an individual folder for the theme you want.
 
 1. put sunpaper.sh wherever you want it.
 2. make it executable:`chmod +x sunpaper.sh`
