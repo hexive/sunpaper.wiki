@@ -11,7 +11,7 @@ Make sure your latitude number ends with N
 and longitude ends with W  
 `longitude="77.0369W"`
 
-Set the full path to the location of the sunpaper/images:  
+Set the full path to the location of the sunpaper theme folder for the wallpaper you want:  
 `wallpaperPath="$HOME/sunpaper/images/The-Desert"`
 
 Set what mode your wallpaper is displayed.  
