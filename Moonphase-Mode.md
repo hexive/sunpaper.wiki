@@ -1,4 +1,4 @@
-Show a wallpaper with the correct moonphase for today's date.
+Show a wallpaper with the correct phase of the moon for today's date.
 
 
 ![Moon Phase](https://raw.githubusercontent.com/hexive/sunpaper/main/screenshots/corporate-moons-560.jpg)
