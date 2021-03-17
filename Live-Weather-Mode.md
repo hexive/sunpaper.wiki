@@ -16,7 +16,7 @@ Enable the live weather mode with:
 We're using an API from openweathermap.org to get your local weather conditions. You'll need to sign up for a free API Key:  
 [https://openweathermap.org/price](https://openweathermap.org/price)
 
-Set you API key in the sunpaper.sh config here:  
+Set your API key in the sunpaper.sh config here:  
 `weather_api_key=""`
 
 We need to set your location with a city id from openweather. You can search for your city id number here:  
