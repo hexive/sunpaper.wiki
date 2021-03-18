@@ -21,7 +21,7 @@ Wallutil has good documentation for installing or building the program from [git
 
 Sunpaper only uses one of the wallutil utilities `setwallpaper` so, if you prefer, instead of building the whole package you can just get that one utility with Go 1.11 or later:
 ```
-go get -u github.com/xyproto/wallutilsthe/cmd/setwallpaper`
+go get -u github.com/xyproto/wallutils/cmd/setwallpaper`
 ```
 
 ## Symbolic link to the current theme
