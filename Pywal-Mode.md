@@ -21,5 +21,5 @@ For example, to use pywal light themes during the day:
 `pywal_options_day="-l"` 
 
 Some pywal options like themes would be in conflict with setting colors by image. If you wish to use pywal themes, set these to false to disable setting colors by image during this timeframe.  
-`pywal_image_day="true"`  
-`pywal_image_night="true"`  
+`pywal_image_day="false"`  
+`pywal_image_night="false"`  
