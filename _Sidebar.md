@@ -14,5 +14,5 @@
   * [as a cron job](https://github.com/hexive/sunpaper/wiki/as-cron)
   * [as a systemd service](https://github.com/hexive/sunpaper/wiki/as-systemd)
 
-[Troubleshooting](https://github.com/hexive/sunpaper/wiki/Troubleshooting)
+[Troubleshooting](https://github.com/hexive/sunpaper/wiki/Troubleshooting)  
 [Creative Uses or Tips & Tricks](https://github.com/hexive/sunpaper/wiki/Creative-Uses)
