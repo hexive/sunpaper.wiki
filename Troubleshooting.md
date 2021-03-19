@@ -33,7 +33,20 @@ Maybe you tried the oguri mode and that's still running?
 Or feh?  
 `pkill feh`
 
-### Maybe my code is a buggy mess and that's the problem.
 
-That wouldn't surprise me at all. Open a github issue and I'm happy to troubleshoot with you until you get this fully ridiculous thing working. Maybe we can make it better so more people can painlessly run this fully ridiculous thing. 
+***
+
+## Sunrise / Sunset times seem off?
+
+Make sure your latitude and longitude is set correctly in the configuration:  
+https://github.com/hexive/sunpaper/wiki/Configure
+
+Run the script with the --report flag to verify those times match your known local sunrise/sunset:  
+`./sunpaper -r` 
+
+***
+
+## Maybe my code is a buggy mess and that's the problem.
+
+That wouldn't surprise me at all. Open a github issue and I'm happy to troubleshoot with you until you get it working. Maybe in the process we can make it better for the next person.
 
