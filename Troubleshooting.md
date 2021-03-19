@@ -33,3 +33,7 @@ Maybe you tried the oguri mode and that's still running?
 Or feh?  
 `pkill feh`
 
+### Maybe my code is a buggy mess and that's the problem.
+
+That wouldn't surprise me at all. Open a github issue and I'm happy to troubleshoot with you until you get this fully ridiculous thing working. Maybe we can make it better so more people can painlessly run this fully ridiculous thing. 
+
