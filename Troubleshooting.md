@@ -20,3 +20,16 @@ Check to see if this command in your terminal sets a wallpaper successfully:
 If all else fails, their docs are pretty good -- maybe you see something there that helps get it working:  
 https://github.com/xyproto/wallutils
 
+### Is something else already setting the wallpaper?
+
+Maybe you have a program or process that is already setting the wallpaper and that's the source of the conflict. You can use the pkill command to kill the process while you test sunpaper.
+
+For example on sway, maybe `swaybg` is running. You can terminate it with:  
+`pkill swaybg`
+
+Maybe you tried the oguri mode and that's still running?  
+`pkill oguri`
+
+Or feh?  
+`pkill feh`
+
