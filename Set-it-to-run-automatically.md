@@ -6,4 +6,4 @@ Ideally, the script is called from something with an interval of 60 seconds. Tha
 * [as a cron job](https://github.com/hexive/sunpaper/wiki/as-cron)
 * [as a systemd service](https://github.com/hexive/sunpaper/wiki/as-systemd)
 
-> Note: all of these methods work best if you ALSO find a way to call `sunpaper.sh -c` once each time your WM starts -- in order to avoid some cache issues across restarts.
+> Note: all of these methods work best if you ALSO find a way to call `sunpaper.sh -c` once each time your window manager starts -- in order to avoid some cache issues across restarts.
