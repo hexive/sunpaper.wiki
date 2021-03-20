@@ -13,4 +13,4 @@ to something like:
 Here's a writeup about how to use Cron to call a script every minute:  
 [https://linuxhint.com/run_cron_job_every_minute/](https://linuxhint.com/run_cron_job_every_minute/)
 
-In addition to the cron setup, you'll ALSO need to set `sunpaper.sh -c` to run every time your window manager loads to prevent weird cache behavior between restarts.
+In addition to the cron setup, you'll ALSO need to set `sunpaper.sh -c` to run ONCE every time your window manager loads to prevent weird cache behavior between restarts.
