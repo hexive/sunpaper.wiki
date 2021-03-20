@@ -48,3 +48,8 @@ Start it up with:
 
 Enable it always with:  
 `systemctl enable sunpaper.timer`
+
+
+***
+
+If you use this method, I'd also recommend finding a way to call `sunpaper.sh -c` once each time your window manager starts, to avoid any issues with cache on restart.
