@@ -56,6 +56,8 @@ The sunpaper daemon `sunpaper.sh -d` is the easiest way to automate the use of t
   * [as a cron job](https://github.com/hexive/sunpaper/wiki/as-cron)
   * [as a systemd service](https://github.com/hexive/sunpaper/wiki/as-systemd)
 
+***
+
 ## Maybe my code is a buggy mess and that's the problem.
 
 That wouldn't surprise me at all. Open a github issue and I'm happy to troubleshoot with you until you get it working. Maybe in the process we can make it better for the next person.
