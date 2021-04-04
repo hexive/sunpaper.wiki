@@ -48,6 +48,8 @@ Run the script with the --report flag to verify those times match your known loc
 
 ## Daemon
 
+The sunpaper daemon `sunpaper.sh -d` is the easiest way to automate the use of the script, but you can also use other methods. Pretty much any process that will call the script every 60 seconds or so will work. For example, 
+
   * [as a waybar module](https://github.com/hexive/sunpaper/wiki/as-waybar)
   * [as a i3blocks module](https://github.com/hexive/sunpaper/wiki/as-i3blocks)
   * [as an applet or shell extension](https://github.com/hexive/sunpaper/wiki/as-extension)
