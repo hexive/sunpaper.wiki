@@ -8,20 +8,6 @@ It can be difficult to keep sunpaper updated with the configuration settings in 
 - See [jso8910 - Suggestion: Add a configuration file](https://github.com/hexive/sunpaper/issues/3)
 
 
-## Building sunwait dependency
-
-If you need to build the sunwait dependency from the [github source](https://github.com/risacher/sunwait) 
-
-- See [testuser73847  - Sunwait build process](https://www.reddit.com/r/unixporn/comments/lt7dtq/oc_sunpaper_dynamic_wallpaper_timing_based_on/gp6etrc/)
-
-
-## Building wallutil dependency
-
-Wallutil has good documentation for installing or building the program from [github source](https://github.com/xyproto/wallutils).
-
-Sunpaper only uses one of the wallutil utilities `setwallpaper` so, if you prefer, instead of building the whole package you can just get that one utility with Go 1.11 or later:
-```
-go get -u github.com/xyproto/wallutils/cmd/setwallpaper`
 ```
 
 ## Symbolic link to the current theme
