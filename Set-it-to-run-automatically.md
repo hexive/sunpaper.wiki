@@ -4,3 +4,6 @@ To start the Sunpaper daemon use:
 `sunpaper.sh -d`
 
 Simply call this command in whatever method your window manager uses to start programs at launch.
+
+If you ever need to stop it manually:  
+`sunpaper.sh -k`
