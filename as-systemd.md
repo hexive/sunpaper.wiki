@@ -1,55 +1,59 @@
 
-(thanks to [/u/Dave77459](https://www.reddit.com/r/unixporn/comments/lt7dtq/oc_sunpaper_dynamic_wallpaper_timing_based_on/gp0z79b/) for sharing his systemd setup)
+> Thanks to [/u/Dave77459](https://www.reddit.com/r/unixporn/comments/lt7dtq/oc_sunpaper_dynamic_wallpaper_timing_based_on/gp0z79b/) for sharing his systemd setup  
+And thanks to github user frost10k for sharing this [updated configuration](https://github.com/hexive/sunpaper/issues/11) below:
 
 If you try this you'll obviously need to adjust the paths below for your particular system. 
 
-> Note: setwallpaper uses a lot of environment variables to decide how to best set your paper -- so if things aren't working out of the box, you may need to fine-tune your override.conf for your specific setup.
 
+$HOME/.config/systemd/user/sunpaper.timer
 
-/etc/systemd/system/sunpaper.timer
 ```
 [Unit]
-Description=Run sunpaper script to change wallpaper 
+Description=Run Sunpaper script to change wallpaper
 
 [Timer]
 OnCalendar=*:0/1
- 
+Unit=sunpaper.service
+
 [Install]
-WantedBy= sunpaper.service
-
+WantedBy=default.target
 ```
+ 
+$HOME/.config/systemd/user/sunpaper.service
 
-/etc/systemd/system/sunpaper.service
 ```
 [Unit]
-Description=sunpaper wallpaper changer
+Description=Sunpaper wallpaper changer
+After=sunpaper_cache.service
 
 [Service]
-User=dave
-Group=dave
-ExecStart=/home/dave/path/to/sunpaper.sh
+ExecStart=/opt/sunpaper/sunpaper.sh
 
 [Install]
 WantedBy=default.target
 ```
 
-/etc/systemd/system/sunpaper.service.d/override.conf
+$HOME/.config/systemd/user/sunpaper_cache.service
+
 ```
+[Unit]
+Description=Clear Sunpaper cache on startup
+
 [Service]
-Environment=DISPLAY=:1
-Environment=HOME=/home/dave/
+Type=oneshot
+RemainAfterExit=no
+ExecStart=/opt/sunpaper/sunpaper.sh -c
+
+[Install]
+WantedBy=default.target
 ```
 
-Relaod systemd daemon:  
-`systemctl daemon-reload`
+#Don't use 'sudo'  
+`systemctl --user daemon-reload`  
+`systemctl --user enable --now sunpaper.timer sunpaper_cache.service`
 
-Start it up with:  
-`systemctl start sunpaper.timer`
-
-Enable it always with:  
-`systemctl enable sunpaper.timer`
+Note:
+    Since I've stored it in /opt it'll need 755 permissions to execute in user mode
 
 
 ***
-
-If you use this method, I'd also recommend finding a way to call `sunpaper.sh -c` once each time your window manager starts, to avoid any issues with cache on restart.
