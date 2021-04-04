@@ -9,11 +9,6 @@
   * [Sway/Oguri mode](https://github.com/hexive/sunpaper/wiki/Sway-Oguri-Mode)
 * [Test it](https://github.com/hexive/sunpaper/wiki/Test-it)  
 * [Set it to run automatically](https://github.com/hexive/sunpaper/wiki/Set-it-to-run-automatically)
-  * [as a waybar module](https://github.com/hexive/sunpaper/wiki/as-waybar)
-  * [as a i3blocks module](https://github.com/hexive/sunpaper/wiki/as-i3blocks)
-  * [as an applet or shell extension](https://github.com/hexive/sunpaper/wiki/as-extension)
-  * [as a cron job](https://github.com/hexive/sunpaper/wiki/as-cron)
-  * [as a systemd service](https://github.com/hexive/sunpaper/wiki/as-systemd)
 
 [Troubleshooting](https://github.com/hexive/sunpaper/wiki/Troubleshooting)  
 [Creative Uses or Tips & Tricks](https://github.com/hexive/sunpaper/wiki/Creative-Uses)
