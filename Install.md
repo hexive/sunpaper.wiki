@@ -16,4 +16,4 @@ Make sure these utilities are already installed. Depending on your distro they m
 3. put the wallpaper folders from sunpaper/images/ wherever you want them.
 4. edit sunpaper.sh to set some configuration options ([configure](https://github.com/hexive/sunpaper/wiki/Configure))
 5. test it out `./sunpaper.sh` ([test-it](https://github.com/hexive/sunpaper/wiki/Test-it))
-6. automate it from a statusbar or cron or systemd etc ([automate-it](https://github.com/hexive/sunpaper/wiki/Set-it-to-run-automatically))
+6. automate it ([automate-it](https://github.com/hexive/sunpaper/wiki/Set-it-to-run-automatically))
