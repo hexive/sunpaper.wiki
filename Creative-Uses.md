@@ -7,7 +7,8 @@ It can be difficult to keep sunpaper updated with the configuration settings in 
 
 Simply copy the first (aprox 185) lines of the sunpaper.sh file to a new file at **~/.config/sunpaper/config**
 
-* that's everything above `##CONFIG OPTIONS END---------------------------- `
+* that's everything above  
+`##CONFIG OPTIONS END---------------------------- `
 * copy don't cut -- you can and should leave the sunpaper.sh config lines in place
 * if you ever update the script check the sunpaper.sh file for new config options 
 
