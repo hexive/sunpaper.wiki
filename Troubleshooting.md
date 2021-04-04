@@ -46,7 +46,7 @@ Run the script with the --report flag to verify those times match your known loc
 
 ***
 
-## Daemon
+## Automation not working as expected?
 
 The sunpaper daemon `sunpaper.sh -d` is the easiest way to automate the use of the script, but you can also use other methods. Pretty much any process that will call the script every 60 seconds or so will work. For example, 
 
