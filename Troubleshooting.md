@@ -46,6 +46,14 @@ Run the script with the --report flag to verify those times match your known loc
 
 ***
 
+## Daemon
+
+  * [as a waybar module](https://github.com/hexive/sunpaper/wiki/as-waybar)
+  * [as a i3blocks module](https://github.com/hexive/sunpaper/wiki/as-i3blocks)
+  * [as an applet or shell extension](https://github.com/hexive/sunpaper/wiki/as-extension)
+  * [as a cron job](https://github.com/hexive/sunpaper/wiki/as-cron)
+  * [as a systemd service](https://github.com/hexive/sunpaper/wiki/as-systemd)
+
 ## Maybe my code is a buggy mess and that's the problem.
 
 That wouldn't surprise me at all. Open a github issue and I'm happy to troubleshoot with you until you get it working. Maybe in the process we can make it better for the next person.
