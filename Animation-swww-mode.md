@@ -15,6 +15,6 @@ swww takes two options for animation control the speed and smoothness of the tra
 transition-fps <1 to 255>   
 transition-step <1 to 255>   
 
-You can set those in sunpaper like this:  
-'swww_fps="5"'  
-'swww_step="5"'
+You can set those for use in sunpaper like this:  
+`swww_fps="5"`  
+`swww_step="5"`
