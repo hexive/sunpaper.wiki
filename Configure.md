@@ -31,7 +31,7 @@ The rest of the configuration settings are for optional display modes.
 
 * [Live Weather Mode](https://github.com/hexive/sunpaper/wiki/Live-Weather-Mode) - show wallpaper based on weather outside
 * [Moonphase Mode](https://github.com/hexive/sunpaper/wiki/Moonphase-Mode) - show wallpaper with correct moon phases for date
-* [Animation/swww Mode](https://github.com/hexive/sunpaper/wiki/Sway-Oguri-Mode) - Animate transitions with swww.
+* [Animation/swww Mode](https://github.com/hexive/sunpaper/wiki/Sway-Oguri-Mode) - animate transitions with swww.
 * [Darkmode](https://github.com/hexive/sunpaper/wiki/Darkmode) - run external scripts on a day/night trigger
 * [Pywal mode](https://github.com/hexive/sunpaper/wiki/Pywal-Mode) - get on-the-fly color scheme changes for each wallpaper change.
 * [Waybar mode](https://github.com/hexive/sunpaper/wiki/Waybar-Mode) - display icon and transition report as tooltip
