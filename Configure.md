@@ -5,10 +5,10 @@ Sunpaper takes a few configuration options available by editing the sunpaper.sh 
 
 Set your latitude and longitude for your current location. If you aren't sure you can get these numbers from places like [latlong.net](https://www.latlong.net/) or even google maps.
 
-Make sure your latitude number ends with N  
+Make sure your latitude number ends with N or S 
 `latitude="38.9072N"`
 
-and longitude ends with W  
+and longitude ends with W or E
 `longitude="77.0369W"`
 
 Set the full path to the location of the sunpaper theme folder for the wallpaper you want:  
@@ -16,7 +16,7 @@ Set the full path to the location of the sunpaper theme folder for the wallpaper
 
 Set what mode your wallpaper is displayed.  
 Options include: stretch | center | tile | scale | zoom | fill  
-`wallpaperMode="scale"`
+`wallpaperMode="scale"`N or S
 
 Sunpaper writes some cache files to keep track of persistent variables. Set a different location for these or just leave it as the default.
 `cachePath="$HOME/.cache"`
