@@ -4,10 +4,10 @@
   * [Basic Configuration](https://github.com/hexive/sunpaper/wiki/Configure)
   * [Live Weather Mode](https://github.com/hexive/sunpaper/wiki/Live-Weather-Mode)
   * [Moonphase Mode](https://github.com/hexive/sunpaper/wiki/Moonphase-Mode)
+  * [Animation/swww mode](https://github.com/hexive/sunpaper/wiki/Animation-swww-Mode)
   * [Darkmode](https://github.com/hexive/sunpaper/wiki/Darkmode)
   * [Pywal mode](https://github.com/hexive/sunpaper/wiki/Pywal-Mode)
   * [Waybar mode](https://github.com/hexive/sunpaper/wiki/Waybar-Mode)
-  * [Animation/swww mode](https://github.com/hexive/sunpaper/wiki/Animation-swww-Mode)
 * [Test it](https://github.com/hexive/sunpaper/wiki/Test-it)  
 * [Set it to run automatically](https://github.com/hexive/sunpaper/wiki/Set-it-to-run-automatically)
 
