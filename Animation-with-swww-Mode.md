@@ -1,6 +1,6 @@
 > **Animation with swww Mode depends on [swww](https://github.com/Horus645/swww) so make sure it's installed and working properly before activating this mode** 
 
-Using SWWW with sunpaper will allow for smooth low memory animated transitions between images. Note: this is a Wayland-Only utility.
+Using swww with sunpaper will allow for smooth low memory animated transitions between images. Note: this is a Wayland-Only utility.
 
 This mode also resolves the issue with a gray flash in Sway whenever changing wallpaper. (https://github.com/swaywm/sway/issues/3693)
 
